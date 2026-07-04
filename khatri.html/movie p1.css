@@ -14,9 +14,6 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: url(Publicité\ De\ Texture\ De\ Fond\ Noir\ d\'écran\ Photo\ Téléchargement\ Gratuit\ -\ Pngtree.jpg);
-  background-repeat: repeat;
-  background-size: cover;
 }
 
 .center-container {
@@ -63,7 +60,6 @@
   background: #111;
   color: #fff;
   padding: 2rem;
-  background: url(Publicité\ De\ Texture\ De\ Fond\ Noir\ d\'écran\ Photo\ Téléchargement\ Gratuit\ -\ Pngtree.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
