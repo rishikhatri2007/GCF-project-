@@ -1,3 +1,0 @@
-- [ ] Edit movie p1.html: Standardize indentation, fix typo 'targer' to 'target', remove invalid button tag, change class 'enter button' to 'enter-button'
-- [x] Edit movie p1.css: Update selector from '.enter button' to '.enter-button', add 'grid-column: 1 / -1;' to '.movie-card-container' and '.enter-button', remove 'white-space: nowrap;' from '.movie-card-container', change 'display: inline-block;' to 'display: block;' in '.movie-card-container'
-- [ ] Verify the changes by opening the page in browser
